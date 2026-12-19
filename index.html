@@ -38,7 +38,7 @@ a.t:active{transform:scale(.95)}
 <script>
 const U=n=>`https://tg.golf/e/guestOrderRedirect?site=50&bayOrTable=${n}&isCommonArea=false`;
 const rng=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
-const SETS={'1-Bays':rng(101,124),'2-Bays':rng(201,224),'3-Bays':rng(301,324).filter(n=>n!==309)};
+const SETS={'1-Bays':rng(101,124),'2-Bays':rng(201,224),'3-Bays':rng(301,324)};
 let cur='2-Bays',markMode=false,occ={};
 try{occ=JSON.parse(localStorage.getItem('occ')||'{}')}catch(e){}
 const save=()=>{try{localStorage.setItem('occ',JSON.stringify(occ))}catch(e){}};
